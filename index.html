@@ -125,7 +125,7 @@
 
       /* Fluid Containers & Rhythm */
       --container-width: min(92vw, clamp(20rem, 74vw, 66rem));
-      --container-hero: min(92vw, clamp(20rem, 80vw, 70rem));
+      --container-hero: min(92vw, 70rem);
       --container-narrow: min(92vw, clamp(20rem, 52vw, 46rem));
       --section-py: clamp(5.25rem, 11.5dvh, 9.5rem);
       --hero-py: clamp(1.75rem, 4dvh, 3.25rem);
@@ -474,7 +474,7 @@
       grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
       align-items: start;
       justify-content: center;
-      gap: clamp(2rem, 3.2vw, 3.5rem);
+      gap: clamp(2.25rem, 4.5vw, 4.5rem);
     }
 
     .hero-left {
@@ -482,7 +482,7 @@
       flex-direction: column;
       align-items: flex-start;
       text-align: left;
-      padding-right: 0;
+      padding-right: clamp(0.5rem, 1.2vw, 1.25rem);
     }
 
     .hero-seo-label {
@@ -634,7 +634,7 @@
     .hero-right {
       position: relative;
       display: flex;
-      justify-content: flex-start;
+      justify-content: flex-end;
       padding-top: 0;
     }
 
