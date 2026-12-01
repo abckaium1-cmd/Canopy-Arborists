@@ -2229,6 +2229,17 @@
       cursor: not-allowed;
     }
   </style>
+  <script>
+    window.addEventListener('error', function (e) {
+      var el = e.target;
+      if (!el || el.tagName !== 'IMG' || el.dataset.fbTried) return;
+      el.dataset.fbTried = '1';
+      var src = el.getAttribute('src') || '';
+      var file = src.split('/').pop();
+      if (!file) return;
+      el.src = src.indexOf('assets/') !== -1 ? './' + file : './assets/' + file;
+    }, true);
+  </script>
 </head>
 <body id="top">
 
