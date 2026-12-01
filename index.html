@@ -1,0 +1,3772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canopy Arborists | Tree Cutting, Stump Grinding &amp; Arborist Care in Healdsburg, CA</title>
+  <meta
+    name="description"
+    content="Canopy Arborists provides tree trimming, safe tree removal, stump grinding, certified arborist consultations, and emergency tree services across Healdsburg and Sonoma County, CA. Call or text (707) 888-4635."
+  />
+  <meta property="og:title" content="Canopy Arborists | Healdsburg &amp; Sonoma County Tree Care" />
+  <meta
+    property="og:description"
+    content="Big stump, big roots, clean finish. Request a free on-site estimate for tree cutting, pruning, stump grinding, or storm cleanup in Sonoma County."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://canopyarborists.com/" />
+  <meta property="og:image" content="./assets/hero-arborist.jpg" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+
+  <!-- Google Fonts: Barlow Condensed + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Canopy Arborists",
+      "url": "https://canopyarborists.com",
+      "telephone": "+1-707-888-4635",
+      "email": "michelle@canopyarborists.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Healdsburg",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        "Healdsburg, CA",
+        "Santa Rosa, CA",
+        "Windsor, CA",
+        "Petaluma, CA",
+        "Sebastopol, CA",
+        "Cloverdale, CA",
+        "Sonoma County, CA"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100069085748689"
+      ]
+    }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS — GREENY BOTANICAL 100% SOLID #HEX ONLY + FLUID SCALING
+       Zero rgba(), zero hsla(), zero opacity modifiers, zero gradients
+       Flat surface separation: #F2F6EE <-> #FFFFFF <-> #E7EFE0 (Zero shadows/borders)
+       ========================================================================== */
+    :root {
+      /* Layer 1: Primitives (Logo-Harmonized Botanical Greeny Palette) */
+      --palette-sage-100:  #E3ECDC;
+      --palette-moss-100:  #D9E6CF;
+      --palette-sage-200:  #C9DBBC;
+      --palette-white:     #FFFFFF;
+
+      --palette-forest-800: #334128;
+      --palette-forest-950: #1B2F0E;
+
+      --palette-olive-600: #5C6C24;
+      --palette-olive-700: #46531B;
+
+      --palette-charcoal-900: #334128;
+      --palette-moss-700:     #4A5742;
+
+      --palette-amber-500: #E48C14;
+
+      /* Layer 2: Semantic Tokens */
+      --color-bg: var(--palette-sage-100);
+      --color-bg-alt: var(--palette-white);
+      --color-surface-soft: var(--palette-moss-100);
+
+      --color-primary: var(--palette-forest-800);
+      --color-primary-hover: var(--palette-forest-950);
+      --color-title: var(--palette-forest-800);
+      --color-btn-bg: var(--palette-olive-600);
+      --color-btn-hover: var(--palette-olive-700);
+      --color-secondary: var(--palette-olive-600);
+      --color-secondary-hover: var(--palette-olive-700);
+
+      --color-star: var(--palette-amber-500);
+      --color-tint-navy: var(--palette-sage-200);
+      --color-tint-olive: var(--palette-moss-100);
+
+      --color-ink: var(--palette-charcoal-900);
+      --color-ink-muted: var(--palette-moss-700);
+      --color-ink-inverse: var(--palette-white);
+      --color-ink-footer: #D8E4CF;
+      --color-divider: var(--palette-sage-200);
+
+      --color-success: var(--palette-olive-700);
+      --color-success-bg: var(--palette-moss-100);
+      --color-error: #8C1D18;
+      --color-error-bg: #FCEAE8;
+
+      /* Typography (Barlow Condensed + Plus Jakarta Sans) */
+      --font-display: 'Barlow Condensed', sans-serif;
+      --font-heading: 'Plus Jakarta Sans', sans-serif;
+      --font-accent: 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+
+      /* Fluid Type Scale (Zero eyebrows) */
+      --text-small: clamp(0.84rem, 0.92vw, 0.96rem);
+      --text-body: clamp(0.95rem, 1.05vw, 1.12rem);
+      --text-lead: clamp(1.04rem, 1.22vw, 1.28rem);
+      --text-h3: clamp(1.28rem, 1.6vw, 1.7rem);
+      --text-h2: clamp(2.35rem, 3.7vw, 3.95rem);
+      --text-h1: clamp(2.5rem, 4.4vw, 4.7rem);
+
+      /* Fluid Containers & Rhythm */
+      --container-width: min(92vw, clamp(20rem, 74vw, 66rem));
+      --container-hero: min(92vw, clamp(20rem, 80vw, 70rem));
+      --container-narrow: min(92vw, clamp(20rem, 52vw, 46rem));
+      --section-py: clamp(5.25rem, 11.5dvh, 9.5rem);
+      --hero-py: clamp(1.75rem, 4dvh, 3.25rem);
+
+      --space-xs: clamp(0.35rem, 0.6vw, 0.65rem);
+      --space-sm: clamp(0.65rem, 1.1vw, 1.15rem);
+      --space-md: clamp(1rem, 1.8vw, 1.85rem);
+      --space-lg: clamp(1.5rem, 2.8vw, 3rem);
+      --grid-gap: clamp(1rem, 2vw, 2.25rem);
+
+      --radius-sharp: clamp(0.15rem, 0.25vw, 0.25rem);
+      --radius-sm: clamp(0.25rem, 0.4vw, 0.4rem);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      line-height: 1.6;
+      color: var(--color-ink);
+      background-color: var(--color-bg);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 0.18rem solid var(--color-primary);
+      outline-offset: 0.15rem;
+    }
+
+    .container {
+      width: var(--container-width);
+      margin-inline: auto;
+    }
+
+    .container-narrow {
+      width: var(--container-narrow);
+      margin-inline: auto;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ==========================================================================
+       3. INTEGRATED HEADER + SPLIT HERO SHELL (No borders/shadows)
+       ========================================================================== */
+    .hero-shell {
+      position: relative;
+      background-color: var(--color-bg-alt);
+      overflow: hidden;
+    }
+
+    .hero-horizon-svg {
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      width: 100%;
+      height: 82%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .site-header {
+      position: relative;
+      z-index: 30;
+      width: var(--container-hero);
+      margin-inline: auto;
+      padding-block: clamp(1.35rem, 2.8dvh, 2.25rem) clamp(0.85rem, 1.6dvh, 1.25rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: auto;
+      height: clamp(4.25rem, 7.6vw, 6.75rem);
+      object-fit: contain;
+      transition: transform 0.2s ease;
+    }
+
+    .brand-link:hover .brand-logo {
+      transform: scale(1.04);
+    }
+
+    .desktop-nav-wrap {
+      display: flex;
+      align-items: center;
+      gap: clamp(1.25rem, 2.4vw, 2.4rem);
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(1.25rem, 2vw, 2rem);
+    }
+
+    .nav-item {
+      position: relative;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(0.88rem, 0.98vw, 1.02rem);
+      color: var(--color-primary);
+      text-decoration: none;
+      padding-block: 0.3rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .nav-item:hover {
+      color: var(--color-primary-hover);
+    }
+
+    .nav-item--active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -0.15rem;
+      width: 100%;
+      height: 0.16rem;
+      background-color: var(--color-primary);
+    }
+
+    .nav-chevron {
+      width: 1em;
+      height: 1em;
+      transition: transform 0.2s ease;
+    }
+
+    .nav-dropdown-group {
+      position: relative;
+    }
+
+    .nav-dropdown-group:hover .nav-chevron,
+    .nav-dropdown-group:focus-within .nav-chevron {
+      transform: rotate(180deg);
+    }
+
+    .nav-dropdown-panel {
+      position: absolute;
+      left: 0;
+      top: 100%;
+      padding-top: 0.55rem;
+      min-width: clamp(15rem, 19vw, 19rem);
+      display: none;
+      z-index: 60;
+    }
+
+    .nav-dropdown-group:hover .nav-dropdown-panel,
+    .nav-dropdown-group:focus-within .nav-dropdown-panel {
+      display: block;
+    }
+
+    .nav-dropdown-box {
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-sharp);
+      padding: var(--space-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .nav-dropdown-link {
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-xs) var(--space-sm);
+      text-decoration: none;
+      border-radius: var(--radius-sharp);
+    }
+
+    .nav-dropdown-link:hover {
+      background-color: var(--color-tint-olive);
+    }
+
+    .nav-dropdown-title {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--color-primary);
+    }
+
+    .nav-dropdown-sub {
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      color: var(--color-secondary-hover);
+    }
+
+    /* Flat Solid 2-Line Call CTA Button (No border, no shadow) */
+    .btn-header-call-2line {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      text-decoration: none;
+      padding: clamp(0.72rem, 1.2dvh, 0.98rem) clamp(1.15rem, 1.75vw, 1.75rem);
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-header-call-2line:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .btn-call-top {
+      font-family: var(--font-accent);
+      font-weight: 700;
+      font-size: clamp(0.6rem, 0.65vw, 0.72rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-ink-inverse);
+    }
+
+    .btn-call-bottom {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(0.9rem, 1.05vw, 1.08rem);
+      line-height: 1.15;
+    }
+
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-mobile-call {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      padding: 0.52rem 0.9rem;
+      border-radius: var(--radius-sharp);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-mobile-call:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .btn-menu-toggle {
+      padding: 0.45rem;
+      background-color: var(--color-bg-alt);
+      border: none;
+      border-radius: var(--radius-sharp);
+      color: var(--color-primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-menu-toggle:hover {
+      background-color: var(--color-tint-olive);
+    }
+
+    .mobile-drawer {
+      display: none;
+      width: var(--container-hero);
+      margin-inline: auto;
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-sharp);
+      padding: var(--space-md);
+      margin-bottom: var(--space-sm);
+      position: relative;
+      z-index: 40;
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .mobile-drawer-link {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--color-primary);
+      text-decoration: none;
+      padding: 0.4rem 0;
+    }
+
+    /* ==========================================================================
+       4. 2-COLUMN SPLIT HERO (Tight Centered Pair + 1:1 Square Photo)
+       ========================================================================== */
+    .hero-split {
+      position: relative;
+      z-index: 10;
+      width: var(--container-hero);
+      margin-inline: auto;
+      padding-block: clamp(2.75rem, 6.5dvh, 4.5rem) clamp(3.25rem, 6.5dvh, 5.25rem);
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      align-items: start;
+      justify-content: center;
+      gap: clamp(2.25rem, 4.5vw, 4.5rem);
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      padding-right: clamp(0.5rem, 1.2vw, 1.25rem);
+    }
+
+    .hero-seo-label {
+      display: block;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: clamp(0.64rem, 0.7vw, 0.75rem);
+      line-height: 1.1;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #C0C9B8;
+      margin-bottom: clamp(0.45rem, 0.8dvh, 0.75rem);
+    }
+
+    .hero-h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.55rem, 4.6vw, 4.95rem);
+      line-height: 0.94;
+      letter-spacing: 0.005em;
+      text-transform: uppercase;
+      color: var(--color-title);
+      margin-bottom: var(--space-sm);
+    }
+
+    .hero-line {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .hero-h1-olive {
+      color: var(--color-title);
+    }
+
+    .hero-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(0.45rem, 0.75dvh, 0.7rem);
+      margin-bottom: var(--space-md);
+    }
+
+    .hero-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-heading);
+      font-weight: 500;
+      font-size: clamp(0.95rem, 1.1vw, 1.12rem);
+      color: var(--color-ink);
+    }
+
+    .square-check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: clamp(1.2rem, 1.35vw, 1.4rem);
+      height: clamp(1.2rem, 1.35vw, 1.4rem);
+      background-color: var(--color-tint-olive);
+      border-radius: var(--radius-sharp);
+      color: var(--color-secondary-hover);
+      font-weight: 700;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    /* Flat #FFFFFF CTA Box (Zero border, zero shadow) */
+    .hero-cta-box {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: clamp(0.65rem, 1.1vw, 1.2rem);
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-sharp);
+      padding: clamp(0.75rem, 1.1vw, 1.15rem) clamp(0.9rem, 1.35vw, 1.45rem);
+      width: min(100%, 33rem);
+      justify-content: space-between;
+    }
+
+    .btn-hero-estimate {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(0.88rem, 0.98vw, 1.04rem);
+      text-decoration: none;
+      padding: clamp(1.1rem, 1.75dvh, 1.45rem) clamp(1.25rem, 1.75vw, 1.9rem);
+      border-radius: var(--radius-sharp);
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-hero-estimate:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .cta-or-sep {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-accent);
+      font-weight: 700;
+      font-size: 0.78rem;
+      color: var(--color-ink-muted);
+      flex-shrink: 0;
+    }
+
+    .cta-or-line {
+      width: 1px;
+      height: 1.1rem;
+      background-color: var(--color-divider);
+    }
+
+    .cta-phone-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      padding: 0.55rem 0.6rem;
+      border-radius: var(--radius-sharp);
+    }
+
+    .cta-phone-block:hover {
+      background-color: var(--color-tint-olive);
+    }
+
+    .cta-phone-kicker {
+      font-family: var(--font-accent);
+      font-weight: 700;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-primary);
+    }
+
+    .cta-phone-digits {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(1.08rem, 1.35vw, 1.35rem);
+      color: var(--color-primary);
+      white-space: nowrap;
+    }
+
+    /* Right Hero 1:1 Square Photo with Reference Dark Border + Overlapping Emblem */
+    .hero-right {
+      position: relative;
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 0;
+    }
+
+    .hero-photo-frame {
+      position: relative;
+      width: min(100%, var(--hero-square-size, clamp(22rem, 31vw, 28.5rem)));
+      aspect-ratio: 1 / 1;
+      background-color: var(--color-primary-hover);
+      border: 5px solid var(--color-primary-hover);
+      border-radius: var(--radius-sm);
+    }
+
+    .hero-photo-frame > img.hero-job-img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: clamp(0.1rem, 0.2vw, 0.2rem);
+    }
+
+    .hero-emblem-badge {
+      position: absolute;
+      right: clamp(-0.75rem, -1vw, -1.15rem);
+      bottom: clamp(-0.75rem, -1vw, -1.15rem);
+      width: clamp(4.75rem, 7.5vw, 6.75rem);
+      height: clamp(4.75rem, 7.5vw, 6.75rem);
+      border-radius: 9999px;
+      background-color: var(--color-bg);
+      object-fit: cover;
+    }
+
+    /* ==========================================================================
+       5. SECTION BASES (Alternating #F4EFEB <-> #FFFFFF, Zero Borders)
+       ========================================================================== */
+    .section {
+      padding-block: var(--section-py);
+      background-color: var(--color-bg);
+    }
+
+    .section--white {
+      background-color: var(--color-bg-alt);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: min(92vw, 48rem);
+      margin-inline: auto;
+      margin-bottom: var(--space-lg);
+    }
+
+    .section-h2 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: var(--text-h2);
+      line-height: 0.98;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      color: var(--color-title);
+    }
+
+    .section-h2-olive {
+      color: var(--color-title);
+    }
+
+    .section-h2-rect-highlight {
+      display: inline;
+      color: var(--color-title);
+    }
+
+    .section-lead {
+      font-size: var(--text-lead);
+      color: var(--color-ink-muted);
+      margin-top: var(--space-sm);
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       6. SERVICES (#services) — 3 + 2 CENTERED GRID & MOBILE SLIDER
+       Uniform Flat #FAF8F5 Cards (Zero borders, zero shadows, zero eyebrows)
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(2.75rem, 4.8vw, 4.5rem) clamp(2rem, 3.5vw, 3.5rem);
+      max-width: min(92vw, clamp(20rem, 72vw, 66rem));
+      margin-inline: auto;
+      align-items: stretch;
+    }
+
+    .service-card {
+      width: 100%;
+      padding: clamp(0.85rem, 1.4vw, 1.35rem) clamp(0.85rem, 1.4vw, 1.35rem) clamp(1.5rem, 2.4vw, 2.15rem);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .service-card-img-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      border: 4px solid var(--color-primary-hover);
+      border-radius: var(--radius-sm);
+      margin-bottom: clamp(0.85rem, 1.3vw, 1.15rem);
+      background-color: var(--color-bg);
+      box-shadow: 0 12px 26px -10px rgba(27, 47, 14, 0.2), 0 4px 10px -4px rgba(27, 47, 14, 0.08);
+    }
+
+    .service-card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .service-card-h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.65rem, 2.15vw, 2.2rem);
+      line-height: 1.12;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--color-title);
+      padding-inline: clamp(0.75rem, 1.4vw, 1.35rem);
+      margin-bottom: 0.55rem;
+    }
+
+    .service-card-points {
+      font-size: var(--text-small);
+      color: var(--color-ink-muted);
+      line-height: 1.6;
+      text-align: center;
+      padding-inline: clamp(1.15rem, 2.1vw, 2rem);
+      margin-bottom: clamp(1.1rem, 1.8vw, 1.5rem);
+      flex: 1;
+    }
+
+    .btn-card-quote {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: clamp(12.5rem, 17vw, 16rem);
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(0.88rem, 0.96vw, 1rem);
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: clamp(0.88rem, 1.4dvh, 1.12rem) clamp(2.85rem, 4.5vw, 4.25rem);
+      border-radius: var(--radius-sharp);
+      border: none;
+      cursor: pointer;
+      margin-top: auto;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-card-quote:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .mobile-slider-controls {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: var(--space-md);
+    }
+
+    .slider-arrow-btn {
+      width: 2.35rem;
+      height: 2.35rem;
+      background-color: var(--color-surface-soft);
+      border: none;
+      border-radius: var(--radius-sharp);
+      color: var(--color-primary);
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .slider-arrow-btn:hover {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+    }
+
+    .slider-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .slider-dot {
+      width: 0.55rem;
+      height: 0.55rem;
+      background-color: var(--color-divider);
+      border: none;
+      border-radius: var(--radius-sharp);
+      cursor: pointer;
+    }
+
+    .slider-dot.is-active {
+      width: 1.35rem;
+      background-color: var(--color-btn-bg);
+    }
+
+    /* ==========================================================================
+       7. ABOUT & WHY CANOPY ARBORISTS VS UNINSURED CREWS
+       ========================================================================== */
+    .split-12 {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: center;
+    }
+
+    .split-12--reversed {
+      grid-template-columns: 5fr 7fr;
+    }
+
+    .split-centered-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .about-subhead {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(1.05rem, 1.35vw, 1.4rem);
+      color: var(--color-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-top: 0.45rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .about-copy {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      max-width: min(92vw, 40rem);
+      color: var(--color-ink-muted);
+    }
+
+    .split-photo-box {
+      width: 100%;
+      max-width: clamp(18rem, 32vw, 28rem);
+      margin-inline: auto;
+      background-color: var(--color-bg);
+      border-radius: var(--radius-sharp);
+    }
+
+    .split-photo-box img {
+      width: 100%;
+      aspect-ratio: 4 / 4.3;
+      object-fit: cover;
+    }
+
+    .split-photo-box--logo {
+      background: none;
+      max-width: clamp(18rem, 30vw, 26rem);
+    }
+
+    .split-photo-box--logo img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: auto;
+      object-fit: contain;
+    }
+
+    /* Comparison Box (Reference Image Layout: 2-Col Inside Soft Container) */
+    .vs-wrapper {
+      max-width: min(92vw, 52rem);
+      margin-inline: auto;
+      background-color: var(--color-bg);
+      border-radius: var(--radius-sm);
+      padding: clamp(0.85rem, 1.5vw, 1.35rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(0.85rem, 1.5vw, 1.35rem);
+      align-items: stretch;
+    }
+
+    .vs-col {
+      padding: clamp(1.25rem, 2.2vw, 2rem);
+      border-radius: var(--radius-sharp);
+      position: relative;
+      text-align: left;
+    }
+
+    .vs-col--canopy {
+      background-color: var(--color-bg-alt);
+      box-shadow: 0 1.15rem 2.25rem -0.75rem #B8C9AC;
+    }
+
+    .vs-col-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .vs-col-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 1.75vw, 1.65rem);
+      line-height: 1.05;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--color-ink-muted);
+    }
+
+    .vs-col--canopy .vs-col-title {
+      color: var(--color-title);
+    }
+
+    .vs-emblem {
+      width: auto;
+      height: clamp(2.6rem, 4.2vw, 3.75rem);
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .vs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(0.65rem, 1.1dvh, 0.9rem);
+    }
+
+    .vs-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: var(--text-body);
+      line-height: 1.45;
+      color: var(--color-ink);
+    }
+
+    .vs-icon-x {
+      color: #B33A36;
+      font-weight: 800;
+      font-size: 1.05em;
+      line-height: 1.35;
+      flex-shrink: 0;
+    }
+
+    .vs-icon-check {
+      color: var(--color-secondary);
+      font-weight: 800;
+      font-size: 1.08em;
+      line-height: 1.35;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       8. SECTION 5: FAST-TRACK ESTIMATE (Light #F2F6EE Section, Dark-Green Form Card Only)
+       ========================================================================== */
+    .billboard-h2 {
+      text-align: center;
+      line-height: 0.88;
+      margin-bottom: 0.75rem;
+    }
+
+    .billboard-top {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.4rem, 4.5vw, 4.75rem);
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      color: var(--color-primary-hover);
+    }
+
+    .billboard-sub {
+      display: block;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: clamp(2.1rem, 3.8vw, 3.95rem);
+      color: var(--color-secondary);
+      text-transform: lowercase;
+      margin-top: -0.06em;
+    }
+
+    .quote-flow-wrap {
+      width: min(92vw, clamp(22rem, 58vw, 50rem));
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(0.9rem, 1.6dvh, 1.25rem);
+    }
+
+    /* Richer Sage-Green 3-Step Form Card (#AFC49F) + Olive (#6E8030) Option Boxes with Green Borders */
+    .quote-card {
+      background-color: #AFC49F;
+      color: var(--color-ink);
+      border-radius: var(--radius-sm);
+      padding: clamp(1.35rem, 2.6vw, 2.35rem);
+      box-shadow: 0 1.25rem 2.5rem -1rem #8FA67E;
+    }
+
+    .step-progress-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.65rem;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .step-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: var(--color-ink);
+    }
+
+    .step-label.is-active {
+      color: var(--color-primary-hover);
+    }
+
+    .step-badge {
+      width: 1.35rem;
+      height: 1.35rem;
+      border-radius: 9999px;
+      background-color: #98B087;
+      color: var(--color-primary-hover);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .step-label.is-active .step-badge {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+    }
+
+    .step-track {
+      width: 100%;
+      height: 0.24rem;
+      background-color: #98B087;
+      margin-bottom: clamp(1.15rem, 2.2dvh, 1.65rem);
+    }
+
+    .step-fill {
+      height: 100%;
+      width: 33.333%;
+      background-color: var(--color-btn-bg);
+      transition: width 0.25s ease;
+    }
+
+    .step-panel {
+      display: none;
+    }
+
+    .step-panel.is-active {
+      display: block;
+    }
+
+    .step-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .step-chip {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background-color: #98B087;
+      color: var(--color-primary-hover);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sharp);
+    }
+
+    .quote-card-h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.35rem, 1.8vw, 1.7rem);
+      letter-spacing: 0.015em;
+      text-transform: uppercase;
+      color: var(--color-primary-hover);
+    }
+
+    .quote-card-sub {
+      font-size: clamp(0.84rem, 0.92vw, 0.94rem);
+      color: var(--color-ink);
+      margin-bottom: clamp(1rem, 1.8dvh, 1.4rem);
+    }
+
+    /* Clearly Separated 2x2 Option Grid — Deeper Sage Unselected + Rich Light-Green Selected */
+    .service-select-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+      margin-bottom: clamp(0.9rem, 1.6dvh, 1.2rem);
+    }
+
+    .service-option-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: clamp(0.95rem, 1.5vw, 1.25rem);
+      background-color: #86A373;
+      border: 1.5px solid #739160;
+      border-radius: var(--radius-sharp);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .service-option-card:hover {
+      background-color: #93B080;
+      border-color: #3D6B29;
+    }
+
+    .service-option-card.is-selected {
+      background-color: var(--color-btn-bg);
+      border: 2px solid var(--color-btn-hover);
+    }
+
+    .service-option-radio {
+      width: 1.15rem;
+      height: 1.15rem;
+      border-radius: 9999px;
+      background-color: #9BB68A;
+      border: 1.5px solid #4A633C;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0;
+      font-weight: 800;
+      color: var(--color-ink-inverse);
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .service-option-card.is-selected .service-option-radio {
+      background-color: var(--color-ink-inverse);
+      border-color: var(--color-ink-inverse);
+      color: var(--color-btn-bg);
+      font-size: 0.74rem;
+    }
+
+    .service-option-title {
+      display: block;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      color: #142615;
+      line-height: 1.2;
+    }
+
+    .service-option-desc {
+      display: block;
+      font-size: 0.78rem;
+      color: #22361B;
+      margin-top: 0.24rem;
+      line-height: 1.4;
+    }
+
+    .service-option-card.is-selected .service-option-title {
+      color: var(--color-ink-inverse);
+    }
+
+    .service-option-card.is-selected .service-option-desc {
+      color: #E7EFE0;
+    }
+
+    .urgent-toggle-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--color-primary-hover);
+      cursor: pointer;
+      margin-bottom: clamp(0.9rem, 1.6dvh, 1.2rem);
+    }
+
+    .urgent-toggle-row input {
+      accent-color: var(--color-btn-bg);
+      width: 0.95rem;
+      height: 0.95rem;
+    }
+
+    .form-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .btn-step-next {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.85rem 1.65rem;
+      border-radius: var(--radius-sharp);
+      border: none;
+      cursor: pointer;
+      margin-left: auto;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-step-next:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .btn-step-back {
+      background-color: #98B087;
+      color: var(--color-primary-hover);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      padding: 0.82rem 1.2rem;
+      border-radius: var(--radius-sharp);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-step-back:hover {
+      background-color: #88A277;
+      color: var(--color-primary-hover);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+      margin-bottom: clamp(1rem, 1.8dvh, 1.4rem);
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .form-field--full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: var(--color-primary-hover);
+    }
+
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 0.74rem 0.92rem;
+      background-color: var(--color-bg-alt);
+      border: 1.5px solid #B2C6A5;
+      border-radius: var(--radius-sharp);
+      font-size: 0.94rem;
+      color: var(--color-ink);
+    }
+
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: var(--color-ink-muted);
+    }
+
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      background-color: var(--color-bg-alt);
+      border-color: var(--color-btn-bg);
+      outline: none;
+    }
+
+    .photo-upload-label {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      background-color: var(--color-bg-alt);
+      border: 1.5px solid #B2C6A5;
+      padding: 0.68rem 0.92rem;
+      border-radius: var(--radius-sharp);
+      cursor: pointer;
+    }
+
+    .photo-upload-label:hover {
+      border-color: var(--color-btn-bg);
+    }
+
+    .photo-upload-btn {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.42rem 0.85rem;
+      border-radius: var(--radius-sharp);
+    }
+
+    .photo-file-status {
+      font-size: 0.82rem;
+      color: var(--color-ink-muted);
+    }
+
+    /* — OR — Divider on Light #F2F6EE Section */
+    .quote-or-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-block: 0.2rem;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-ink-muted);
+    }
+
+    .quote-or-line {
+      width: clamp(3.5rem, 10vw, 7rem);
+      height: 1px;
+      background-color: var(--color-divider);
+    }
+
+    /* Direct Call Strip — Matching #AFC49F Form Card Bg */
+    .direct-call-strip {
+      background-color: #AFC49F;
+      border-radius: var(--radius-sm);
+      padding: clamp(0.9rem, 1.4vw, 1.25rem) clamp(1.1rem, 1.8vw, 1.6rem);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .direct-call-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .direct-call-icon {
+      width: clamp(2.35rem, 2.8vw, 2.7rem);
+      height: clamp(2.35rem, 2.8vw, 2.7rem);
+      background-color: var(--color-tint-olive);
+      border-radius: var(--radius-sharp);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .direct-call-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.1rem, 1.35vw, 1.35rem);
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      color: var(--color-primary-hover);
+      display: block;
+      line-height: 1.1;
+    }
+
+    .direct-call-sub {
+      font-size: clamp(0.76rem, 0.84vw, 0.86rem);
+      color: var(--color-ink);
+    }
+
+    .btn-direct-call {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.78rem 1.35rem;
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-direct-call:hover {
+      background-color: var(--color-secondary);
+    }
+
+    /* Light #FFFFFF Bottom 3 Trust Tiles on #F2F6EE Section */
+    .quote-trust-tiles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+
+    .quote-trust-tile {
+      background-color: #E8F0E2;
+      border-radius: var(--radius-sharp);
+      padding: 0.78rem 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-primary-hover);
+      text-align: center;
+    }
+
+    .quote-trust-tile span:first-child {
+      color: var(--color-secondary);
+      font-weight: 800;
+    }
+
+    .form-feedback {
+      margin-top: 0.85rem;
+      padding: 0.8rem 0.95rem;
+      border-radius: var(--radius-sharp);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .form-feedback.is-error {
+      display: block;
+      background-color: var(--color-error-bg);
+      color: var(--color-error);
+    }
+
+    .form-feedback.is-success {
+      display: block;
+      background-color: var(--color-surface-soft);
+      color: var(--color-primary-hover);
+    }
+
+    /* ==========================================================================
+       9. REVIEWS (#reviews) — 2-Row Autoplay Marquee (Same Card Design)
+       ========================================================================== */
+    @keyframes reviewMarqueeLeft {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes reviewMarqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
+
+    .reviews-marquee {
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: var(--grid-gap);
+    }
+
+    .reviews-row {
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .reviews-track {
+      display: flex;
+      flex-shrink: 0;
+      width: max-content;
+      gap: var(--grid-gap);
+      padding-right: var(--grid-gap);
+      will-change: transform;
+    }
+
+    .reviews-track--left {
+      animation: reviewMarqueeLeft 15s linear infinite;
+    }
+
+    .reviews-track--right {
+      animation: reviewMarqueeRight 15s linear infinite;
+    }
+
+    .reviews-marquee:hover .reviews-track,
+    .reviews-marquee:active .reviews-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reviews-track--left,
+      .reviews-track--right {
+        animation: none;
+      }
+    }
+
+    .review-card {
+      width: min(82vw, 20rem);
+      flex-shrink: 0;
+      background-color: var(--color-surface-soft);
+      border-radius: var(--radius-sharp);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      gap: var(--space-md);
+    }
+
+    .review-stars-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      margin-bottom: var(--space-xs);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--color-ink);
+    }
+
+    .review-stars-glyphs {
+      color: var(--color-star);
+      letter-spacing: 0.05em;
+    }
+
+    .review-quote {
+      font-size: var(--text-body);
+      color: var(--color-ink);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .review-name-tag {
+      display: inline-block;
+      background-color: var(--color-primary);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sharp);
+    }
+
+    .review-city {
+      font-size: 0.8rem;
+      color: var(--color-ink-muted);
+      margin-top: 0.3rem;
+    }
+
+    /* ==========================================================================
+       10. FAQ (#faq) — Direct Static Q&A Cards (Zero borders/shadows)
+       ========================================================================== */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .faq-item {
+      background-color: var(--color-bg);
+      border-radius: var(--radius-sharp);
+      padding: var(--space-md);
+    }
+
+    .faq-question {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(1rem, 1.25vw, 1.25rem);
+      color: var(--color-title);
+      margin-bottom: var(--space-xs);
+    }
+
+    .faq-answer {
+      color: var(--color-ink-muted);
+      font-size: var(--text-body);
+    }
+
+    .faq-help-banner {
+      margin-top: var(--space-lg);
+      background-color: var(--color-bg);
+      border-radius: var(--radius-sharp);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: var(--space-sm);
+    }
+
+    /* ==========================================================================
+       11. FOOTER (Full 4-Col Desktop/Tab, Short Logo + 3 Items Mobile) + STICKY BAR
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      padding-block: clamp(2.5rem, 6dvh, 4.5rem) clamp(5rem, 8dvh, 3rem);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 4fr 2.5fr 2.5fr 3fr;
+      gap: var(--space-lg);
+      padding-bottom: var(--space-lg);
+    }
+
+    .footer-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: var(--space-sm);
+    }
+
+    .footer-logo {
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 9999px;
+      object-fit: cover;
+      background-color: var(--color-bg-alt);
+    }
+
+    .footer-heading {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-primary-hover);
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--color-ink-muted);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--color-primary-hover);
+    }
+
+    .footer-cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      padding: 0.78rem 1rem;
+      border-radius: var(--radius-sharp);
+      margin-bottom: 0.6rem;
+      transition: background-color 0.15s ease;
+    }
+
+    .footer-cta-btn:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .footer-fb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.65rem;
+      height: 2.65rem;
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      text-decoration: none;
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.15s ease;
+    }
+
+    .footer-fb-btn svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      fill: currentColor;
+    }
+
+    .footer-fb-btn:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .footer-bottom {
+      padding-top: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.82rem;
+      color: var(--color-ink-muted);
+    }
+
+    .footer-mobile-compact {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.75rem;
+    }
+
+    .footer-mobile-logo {
+      width: auto;
+      height: 2.65rem;
+      object-fit: contain;
+    }
+
+    .footer-mobile-items {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .footer-contact-link {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--color-primary-hover);
+      text-decoration: none;
+    }
+
+    .footer-contact-link:hover {
+      color: var(--color-secondary);
+    }
+
+    /* ==========================================================================
+       12. RESPONSIVE BREAKPOINTS (FULL CENTER-ALIGNED MOBILE VIEW)
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .desktop-nav-wrap {
+        display: none;
+      }
+      .mobile-header-actions {
+        display: flex;
+      }
+      .mobile-drawer {
+        align-items: center;
+        text-align: center;
+      }
+      .hero-split,
+      .split-12,
+      .split-12--reversed,
+      .vs-wrapper {
+        grid-template-columns: 1fr;
+      }
+      .hero-split {
+        padding-block: clamp(1.75rem, 4dvh, 3rem) clamp(4.5rem, 10dvh, 7rem);
+        gap: clamp(1.75rem, 4vw, 2.75rem);
+      }
+      .hero-left {
+        padding-right: 0;
+        align-items: center;
+        text-align: center;
+      }
+      .hero-checklist {
+        align-items: center;
+      }
+      .hero-cta-box {
+        margin-inline: auto;
+      }
+      .hero-right {
+        justify-content: center;
+        padding-top: 0;
+      }
+      .hero-photo-frame {
+        width: min(100%, clamp(18rem, 66vw, 26rem));
+        margin-inline: auto;
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 767px) {
+      .site-footer {
+        padding-block: 1.25rem 4.5rem;
+      }
+      .footer-desktop {
+        display: none;
+      }
+      .footer-mobile-compact {
+        display: flex;
+      }
+      .site-header {
+        padding-block: 1rem 0.75rem;
+      }
+      .brand-logo {
+        height: 3.75rem;
+      }
+      .hero-seo-label {
+        text-align: center;
+      }
+      .hero-h1 {
+        font-size: clamp(2.15rem, 10vw, 3.1rem);
+        text-align: center;
+      }
+      .hero-line {
+        white-space: normal;
+      }
+      .hero-checklist li {
+        justify-content: center;
+        text-align: center;
+      }
+      .hero-cta-box {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+      }
+      .cta-or-sep {
+        flex-direction: row;
+        gap: 0.5rem;
+      }
+      .cta-or-line {
+        width: 2rem;
+        height: 1px;
+      }
+      .hero-right {
+        width: 100%;
+        justify-content: center;
+      }
+      .hero-photo-frame {
+        width: 100%;
+        max-width: 100%;
+      }
+      .hero-emblem-badge {
+        right: 0.45rem;
+        bottom: -0.85rem;
+      }
+      .services-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 1rem;
+        padding-bottom: 0.5rem;
+        scrollbar-width: none;
+      }
+      .services-grid::-webkit-scrollbar {
+        display: none;
+      }
+      .service-card {
+        min-width: 86vw;
+        scroll-snap-align: center;
+      }
+      .mobile-slider-controls {
+        display: flex;
+      }
+      .vs-col {
+        text-align: center;
+      }
+      .vs-col-head {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
+      .vs-list li {
+        justify-content: center;
+        text-align: left;
+      }
+      .quote-card {
+        text-align: center;
+      }
+      .step-title-row {
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.45rem;
+      }
+      .step-progress-head {
+        justify-content: center;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+      .service-select-grid,
+      .form-grid,
+      .quote-trust-tiles,
+      .reviews-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-field {
+        text-align: left;
+      }
+      .urgent-toggle-row {
+        justify-content: center;
+        text-align: left;
+      }
+      .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+      }
+      .btn-step-next,
+      .btn-step-back {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+      }
+      .direct-call-strip {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .direct-call-left {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .btn-direct-call {
+        width: 100%;
+      }
+      .faq-item {
+        text-align: center;
+      }
+      .site-footer {
+        text-align: center;
+        padding-bottom: 3rem;
+      }
+      .footer-brand-row {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+      }
+      .footer-grid p {
+        margin-inline: auto;
+      }
+      .footer-links {
+        align-items: center;
+      }
+      .footer-cta-btn,
+      .footer-fb-btn {
+        max-width: 19rem;
+        margin-inline: auto;
+      }
+      .footer-bottom {
+        justify-content: center;
+        text-align: center;
+      }
+      .chat-fab {
+        bottom: 1rem;
+        right: 0.85rem;
+      }
+      .chat-panel {
+        bottom: 4.65rem;
+        right: 0.75rem;
+        width: calc(100vw - 1.5rem);
+      }
+    }
+
+    /* ==========================================================================
+       13. CUSTOM N8N CHAT WIDGET (100% Solid #HEX Botanical Greeny)
+       ========================================================================== */
+    .chat-fab {
+      position: fixed;
+      right: clamp(1rem, 2vw, 1.65rem);
+      bottom: clamp(1rem, 2vw, 1.65rem);
+      z-index: 70;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background-color: var(--color-primary-hover);
+      color: var(--color-ink-inverse);
+      border: 2px solid var(--color-secondary);
+      border-radius: var(--radius-sm);
+      padding: 0.72rem 1.05rem;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.86rem;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .chat-fab:hover {
+      background-color: var(--color-primary);
+    }
+
+    .chat-panel {
+      position: fixed;
+      right: clamp(1rem, 2vw, 1.65rem);
+      bottom: clamp(4.65rem, 8dvh, 5.5rem);
+      z-index: 75;
+      width: min(92vw, 22.5rem);
+      height: min(72dvh, 30rem);
+      background-color: var(--color-bg);
+      border: 2px solid var(--color-primary-hover);
+      border-radius: var(--radius-sm);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-panel.is-open {
+      display: flex;
+    }
+
+    .chat-head {
+      background-color: var(--color-primary-hover);
+      color: var(--color-ink-inverse);
+      padding: 0.75rem 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .chat-head-left {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .chat-head-logo {
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: 9999px;
+      object-fit: cover;
+      background-color: var(--color-bg);
+    }
+
+    .chat-head-title {
+      display: block;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9rem;
+      line-height: 1.15;
+    }
+
+    .chat-head-sub {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--color-ink-footer);
+    }
+
+    .chat-close-btn {
+      background-color: var(--color-primary);
+      color: var(--color-ink-inverse);
+      border: none;
+      border-radius: var(--radius-sharp);
+      width: 1.85rem;
+      height: 1.85rem;
+      font-size: 1.1rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .chat-msg {
+      max-width: 85%;
+      padding: 0.62rem 0.82rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      line-height: 1.48;
+      word-wrap: break-word;
+    }
+
+    .chat-msg--bot {
+      align-self: flex-start;
+      background-color: var(--color-bg-alt);
+      color: var(--color-ink);
+    }
+
+    .chat-msg--user {
+      align-self: flex-end;
+      background-color: var(--color-primary);
+      color: var(--color-ink-inverse);
+    }
+
+    .chat-quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding: 0 0.85rem 0.65rem;
+    }
+
+    .chat-quick-btn {
+      background-color: var(--color-surface-soft);
+      color: var(--color-primary);
+      border: 1px solid var(--color-divider);
+      border-radius: var(--radius-sharp);
+      padding: 0.34rem 0.62rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.75rem;
+      cursor: pointer;
+    }
+
+    .chat-quick-btn:hover {
+      background-color: var(--color-secondary);
+      color: var(--color-ink-inverse);
+      border-color: var(--color-secondary);
+    }
+
+    .chat-form {
+      background-color: var(--color-bg-alt);
+      padding: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      border-top: 1px solid var(--color-divider);
+    }
+
+    .chat-input {
+      flex: 1;
+      min-width: 0;
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      border: none;
+      border-radius: var(--radius-sharp);
+      padding: 0.58rem 0.72rem;
+      font-size: 0.86rem;
+    }
+
+    .chat-input:focus {
+      outline: 0.12rem solid var(--color-primary);
+    }
+
+    .chat-send-btn {
+      background-color: var(--color-btn-bg);
+      color: var(--color-ink-inverse);
+      border: none;
+      border-radius: var(--radius-sharp);
+      padding: 0.58rem 0.9rem;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .chat-send-btn:hover {
+      background-color: var(--color-btn-hover);
+    }
+
+    .chat-send-btn:disabled {
+      background-color: var(--color-divider);
+      color: var(--color-ink-muted);
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- ========================================================================
+       HEADER + SPLIT HERO SHELL
+       ======================================================================== -->
+  <div class="hero-shell">
+    <svg class="hero-horizon-svg" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#F6F9F3" d="M 0 420 L 0 285 L -5 285 L 20 264 L 3 247 L 25 226 L 10 208 L 29 187 L 18 170 L 34 149 L 25 132 L 38 111 L 33 93 L 42 72 L 50 55 L 58 72 L 67 93 L 62 111 L 75 132 L 66 149 L 82 170 L 71 187 L 90 208 L 75 226 L 97 247 L 80 264 L 105 285 L 92 285 L 117 269 L 100 256 L 122 239 L 107 226 L 126 210 L 114 196 L 130 180 L 122 167 L 134 151 L 129 138 L 139 121 L 146 108 L 153 121 L 163 138 L 158 151 L 170 167 L 162 180 L 178 196 L 166 210 L 185 226 L 170 239 L 192 256 L 175 269 L 200 285 L 170 285 L 195 272 L 178 261 L 200 248 L 185 237 L 204 224 L 192 214 L 208 200 L 200 190 L 212 177 L 207 166 L 217 153 L 224 142 L 231 153 L 241 166 L 236 177 L 248 190 L 240 200 L 256 214 L 244 224 L 263 237 L 248 248 L 270 261 L 253 272 L 278 285 L 280 285 L 306 267 L 288 252 L 311 233 L 296 218 L 315 200 L 303 185 L 320 167 L 311 152 L 324 133 L 319 118 L 329 100 L 337 85 L 345 100 L 355 118 L 350 133 L 363 152 L 354 167 L 371 185 L 359 200 L 378 218 L 363 233 L 386 252 L 368 267 L 394 285 L 362 285 L 385 273 L 369 263 L 389 251 L 376 241 L 394 229 L 383 219 L 398 207 L 390 197 L 402 185 L 397 175 L 406 163 L 413 153 L 420 163 L 429 175 L 424 185 L 436 197 L 428 207 L 443 219 L 432 229 L 450 241 L 437 251 L 457 263 L 441 273 L 464 285 L 476 285 L 495 272 L 481 262 L 498 249 L 487 239 L 501 226 L 492 216 L 504 203 L 498 193 L 507 180 L 503 170 L 510 157 L 516 147 L 522 157 L 529 170 L 525 180 L 534 193 L 528 203 L 540 216 L 531 226 L 545 239 L 534 249 L 551 262 L 537 272 L 556 285 L 568 285 L 595 265 L 576 248 L 600 227 L 584 211 L 604 190 L 592 174 L 609 153 L 600 136 L 613 116 L 608 99 L 618 79 L 626 62 L 634 79 L 644 99 L 639 116 L 652 136 L 643 153 L 660 174 L 648 190 L 668 211 L 652 227 L 676 248 L 657 265 L 684 285 L 639 285 L 662 267 L 646 252 L 666 234 L 653 220 L 670 202 L 660 187 L 674 169 L 666 154 L 678 136 L 673 122 L 682 104 L 689 89 L 696 104 L 705 122 L 700 136 L 712 154 L 704 169 L 718 187 L 708 202 L 725 220 L 712 234 L 732 252 L 716 267 L 739 285 L 753 285 L 779 266 L 761 251 L 784 233 L 769 217 L 788 199 L 776 184 L 793 165 L 784 150 L 797 131 L 792 116 L 802 97 L 810 82 L 818 97 L 828 116 L 823 131 L 836 150 L 827 165 L 844 184 L 832 199 L 851 217 L 836 233 L 859 251 L 841 266 L 867 285 L 850 285 L 867 267 L 855 252 L 870 234 L 860 219 L 873 200 L 865 186 L 876 167 L 870 152 L 879 134 L 875 119 L 882 101 L 887 86 L 892 101 L 899 119 L 895 134 L 904 152 L 898 167 L 909 186 L 901 200 L 914 219 L 904 234 L 919 252 L 907 267 L 924 285 L 966 285 L 984 273 L 971 264 L 987 252 L 977 242 L 990 231 L 982 221 L 993 209 L 987 200 L 996 188 L 993 178 L 1000 167 L 1005 157 L 1010 167 L 1017 178 L 1014 188 L 1023 200 L 1017 209 L 1028 221 L 1020 231 L 1033 242 L 1023 252 L 1039 264 L 1026 273 L 1044 285 L 1024 285 L 1045 272 L 1030 261 L 1048 248 L 1036 237 L 1052 224 L 1042 213 L 1056 200 L 1049 189 L 1059 176 L 1055 165 L 1063 152 L 1069 141 L 1075 152 L 1083 165 L 1079 176 L 1089 189 L 1082 200 L 1096 213 L 1086 224 L 1102 237 L 1090 248 L 1108 261 L 1093 272 L 1114 285 L 1111 285 L 1135 265 L 1118 248 L 1139 228 L 1125 212 L 1143 192 L 1132 176 L 1147 155 L 1139 139 L 1152 119 L 1147 102 L 1156 82 L 1163 66 L 1170 82 L 1179 102 L 1174 119 L 1187 139 L 1179 155 L 1194 176 L 1183 192 L 1201 212 L 1187 228 L 1208 248 L 1191 265 L 1215 285 L 1221 285 L 1247 269 L 1229 256 L 1251 240 L 1236 226 L 1256 210 L 1244 197 L 1260 181 L 1252 168 L 1265 152 L 1259 138 L 1269 122 L 1277 109 L 1285 122 L 1295 138 L 1289 152 L 1302 168 L 1294 181 L 1310 197 L 1298 210 L 1318 226 L 1303 240 L 1325 256 L 1307 269 L 1333 285 L 1320 285 L 1340 268 L 1326 254 L 1344 237 L 1332 223 L 1347 206 L 1338 192 L 1351 175 L 1344 161 L 1354 144 L 1350 130 L 1358 113 L 1364 99 L 1370 113 L 1378 130 L 1374 144 L 1384 161 L 1377 175 L 1390 192 L 1381 206 L 1396 223 L 1384 237 L 1402 254 L 1388 268 L 1408 285 L 1440 285 L 1440 420 Z" />
+      <path fill="#E8F0E2" d="M 0 420 L 0 325 L -28 325 L -6 313 L -21 304 L -2 292 L -15 283 L 2 271 L -8 262 L 6 250 L -2 240 L 9 229 L 5 219 L 13 208 L 20 198 L 27 208 L 35 219 L 31 229 L 42 240 L 34 250 L 48 262 L 38 271 L 55 283 L 42 292 L 61 304 L 46 313 L 68 325 L 47 325 L 63 309 L 52 296 L 66 280 L 57 267 L 69 251 L 61 238 L 72 222 L 66 209 L 74 193 L 71 180 L 77 164 L 82 151 L 87 164 L 93 180 L 90 193 L 98 209 L 92 222 L 103 238 L 95 251 L 107 267 L 98 280 L 112 296 L 101 309 L 117 325 L 137 325 L 156 309 L 143 296 L 159 280 L 148 267 L 163 251 L 154 238 L 166 223 L 159 210 L 169 194 L 165 181 L 172 165 L 178 152 L 184 165 L 191 181 L 187 194 L 197 210 L 190 223 L 202 238 L 193 251 L 208 267 L 197 280 L 213 296 L 200 309 L 219 325 L 224 325 L 240 310 L 229 298 L 243 284 L 234 272 L 246 257 L 238 245 L 249 230 L 243 218 L 251 204 L 248 192 L 254 177 L 259 165 L 264 177 L 270 192 L 267 204 L 275 218 L 269 230 L 280 245 L 272 257 L 284 272 L 275 284 L 289 298 L 278 310 L 294 325 L 308 325 L 327 314 L 313 305 L 331 293 L 319 284 L 334 273 L 325 264 L 337 253 L 331 244 L 341 232 L 337 223 L 344 212 L 350 203 L 356 212 L 363 223 L 359 232 L 369 244 L 363 253 L 375 264 L 366 273 L 381 284 L 369 293 L 387 305 L 373 314 L 392 325 L 386 325 L 408 314 L 392 305 L 412 294 L 399 285 L 416 274 L 405 266 L 420 255 L 412 246 L 423 235 L 419 226 L 427 215 L 434 206 L 441 215 L 449 226 L 445 235 L 456 246 L 448 255 L 463 266 L 452 274 L 469 285 L 456 294 L 476 305 L 460 314 L 482 325 L 466 325 L 482 316 L 471 310 L 485 301 L 476 294 L 488 285 L 481 278 L 491 270 L 485 263 L 493 254 L 490 248 L 496 239 L 501 232 L 506 239 L 512 248 L 509 254 L 517 263 L 511 270 L 521 278 L 514 285 L 526 294 L 517 301 L 531 310 L 520 316 L 536 325 L 556 325 L 573 308 L 561 294 L 576 276 L 566 262 L 579 245 L 571 231 L 581 214 L 576 200 L 584 182 L 581 168 L 587 151 L 592 137 L 597 151 L 603 168 L 600 182 L 608 200 L 603 214 L 613 231 L 605 245 L 618 262 L 608 276 L 623 294 L 611 308 L 628 325 L 626 325 L 646 316 L 632 308 L 649 298 L 638 291 L 652 281 L 644 274 L 656 264 L 649 256 L 659 247 L 655 239 L 662 230 L 668 222 L 674 230 L 681 239 L 677 247 L 687 256 L 680 264 L 692 274 L 684 281 L 698 291 L 687 298 L 704 308 L 690 316 L 710 325 L 717 325 L 732 316 L 722 309 L 735 300 L 726 292 L 738 283 L 731 276 L 740 267 L 735 260 L 743 251 L 740 243 L 745 234 L 750 227 L 755 234 L 760 243 L 757 251 L 765 260 L 760 267 L 769 276 L 762 283 L 774 292 L 765 300 L 778 309 L 768 316 L 783 325 L 814 325 L 830 309 L 819 296 L 832 279 L 823 266 L 835 250 L 828 236 L 837 220 L 832 207 L 840 191 L 837 178 L 842 161 L 847 148 L 852 161 L 857 178 L 854 191 L 862 207 L 857 220 L 866 236 L 859 250 L 871 266 L 862 279 L 875 296 L 864 309 L 880 325 L 874 325 L 890 314 L 879 306 L 892 295 L 883 286 L 895 276 L 888 267 L 898 256 L 893 248 L 901 237 L 897 228 L 903 218 L 908 209 L 913 218 L 919 228 L 915 237 L 923 248 L 918 256 L 928 267 L 921 276 L 933 286 L 924 295 L 937 306 L 926 314 L 942 325 L 954 325 L 975 312 L 960 302 L 978 289 L 966 279 L 982 266 L 972 256 L 986 243 L 979 233 L 989 220 L 985 210 L 993 197 L 999 187 L 1005 197 L 1013 210 L 1009 220 L 1019 233 L 1012 243 L 1026 256 L 1016 266 L 1032 279 L 1020 289 L 1038 302 L 1023 312 L 1044 325 L 1040 325 L 1058 316 L 1046 308 L 1061 299 L 1051 292 L 1064 283 L 1056 276 L 1068 266 L 1062 259 L 1071 250 L 1067 242 L 1074 233 L 1079 226 L 1084 233 L 1091 242 L 1087 250 L 1096 259 L 1090 266 L 1102 276 L 1094 283 L 1107 292 L 1097 299 L 1112 308 L 1100 316 L 1118 325 L 1131 325 L 1150 309 L 1137 296 L 1153 280 L 1142 266 L 1157 250 L 1148 237 L 1160 221 L 1153 208 L 1163 192 L 1159 178 L 1166 162 L 1172 149 L 1178 162 L 1185 178 L 1181 192 L 1191 208 L 1184 221 L 1196 237 L 1187 250 L 1202 266 L 1191 280 L 1207 296 L 1194 309 L 1213 325 L 1198 325 L 1217 316 L 1204 308 L 1221 299 L 1209 291 L 1224 282 L 1215 274 L 1227 265 L 1221 258 L 1231 248 L 1227 241 L 1234 232 L 1240 224 L 1246 232 L 1253 241 L 1249 248 L 1259 258 L 1253 265 L 1265 274 L 1256 282 L 1271 291 L 1259 299 L 1276 308 L 1263 316 L 1282 325 L 1276 325 L 1298 317 L 1283 310 L 1301 301 L 1289 295 L 1305 286 L 1295 280 L 1308 271 L 1301 264 L 1312 256 L 1308 249 L 1316 241 L 1322 234 L 1328 241 L 1336 249 L 1332 256 L 1343 264 L 1336 271 L 1349 280 L 1339 286 L 1355 295 L 1343 301 L 1361 310 L 1346 317 L 1368 325 L 1382 325 L 1398 315 L 1386 308 L 1401 298 L 1391 290 L 1404 280 L 1396 272 L 1407 263 L 1401 255 L 1410 245 L 1406 238 L 1413 228 L 1418 220 L 1423 228 L 1430 238 L 1426 245 L 1435 255 L 1429 263 L 1440 272 L 1432 280 L 1445 290 L 1435 298 L 1450 308 L 1438 315 L 1454 325 L 1440 325 L 1440 420 Z" />
+    </svg>
+
+    <header class="site-header">
+      <a href="#top" class="brand-link" aria-label="Canopy Arborists Home">
+        <img src="./assets/logo-header.png" alt="Canopy Arborists" class="brand-logo" />
+      </a>
+
+      <div class="desktop-nav-wrap">
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#top" class="nav-item nav-item--active">Home</a>
+
+          <div class="nav-dropdown-group">
+            <button type="button" class="nav-item" aria-haspopup="true">
+              <span>Services</span>
+              <svg class="nav-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="nav-dropdown-panel">
+              <div class="nav-dropdown-box">
+                <a href="#services" class="nav-dropdown-link">
+                  <span class="nav-dropdown-title">Tree Trimming &amp; Pruning</span>
+                  <span class="nav-dropdown-sub">Structural Health &amp; Deadwood Removal</span>
+                </a>
+                <a href="#services" class="nav-dropdown-link">
+                  <span class="nav-dropdown-title">Tree Removal &amp; Safety</span>
+                  <span class="nav-dropdown-sub">Controlled Rigging &amp; Risk Assessment</span>
+                </a>
+                <a href="#services" class="nav-dropdown-link">
+                  <span class="nav-dropdown-title">Stump Grinding</span>
+                  <span class="nav-dropdown-sub">Big Stump, Big Roots, Clean Finish</span>
+                </a>
+                <a href="#services" class="nav-dropdown-link">
+                  <span class="nav-dropdown-title">Certified Arborist Consultations</span>
+                  <span class="nav-dropdown-sub">Disease Diagnosis &amp; Plant Health Care</span>
+                </a>
+                <a href="#services" class="nav-dropdown-link">
+                  <span class="nav-dropdown-title">Emergency Tree Services</span>
+                  <span class="nav-dropdown-sub">Rapid Storm &amp; Fallen Tree Response</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#quote-form" class="nav-item">Free Estimate</a>
+        </nav>
+
+        <a href="tel:+17078884635" class="btn-header-call-2line">
+          <span class="btn-call-top">Call or Text Us</span>
+          <span class="btn-call-bottom">(707) 888-4635</span>
+        </a>
+      </div>
+
+      <div class="mobile-header-actions">
+        <a href="tel:+17078884635" class="btn-mobile-call">Call</a>
+        <button type="button" class="btn-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" id="mobileMenuBtn">
+          <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="#top" class="mobile-drawer-link" onclick="toggleMobileMenu()">Home</a>
+      <a href="#services" class="mobile-drawer-link" onclick="toggleMobileMenu()">Services</a>
+      <a href="#about" class="mobile-drawer-link" onclick="toggleMobileMenu()">About Us</a>
+      <a href="#why-choose" class="mobile-drawer-link" onclick="toggleMobileMenu()">Why Canopy Arborists</a>
+      <a href="#quote-form" class="mobile-drawer-link" onclick="toggleMobileMenu()">Free Estimate &amp; Areas</a>
+      <a href="tel:+17078884635" class="btn-header-call-2line" style="width: 100%;">
+        <span class="btn-call-top">Call or Text Us</span>
+        <span class="btn-call-bottom">(707) 888-4635</span>
+      </a>
+    </div>
+
+    <main class="hero-split">
+      <div class="hero-left">
+        <p class="hero-seo-label">Tree Service And Arborist Care In Healdsburg California</p>
+        <h1 class="hero-h1">
+          <span class="hero-line">Tree Service</span>
+          <span class="hero-line">Serving</span>
+          <span class="hero-line">Healdsburg &amp;</span>
+          <span class="hero-line hero-h1-olive">Sonoma County</span>
+        </h1>
+
+        <ul class="hero-checklist">
+          <li><span class="square-check">✓</span> Same-Day Free Estimates</li>
+          <li><span class="square-check">✓</span> Upfront, Transparent Pricing</li>
+          <li><span class="square-check">✓</span> Local Healdsburg Crew &amp; Clean Finish</li>
+        </ul>
+
+        <div class="hero-cta-box">
+          <a href="#quote-form" class="btn-hero-estimate">Get a Free Estimate</a>
+
+          <div class="cta-or-sep" aria-hidden="true">
+            <div class="cta-or-line"></div>
+            <span>or</span>
+            <div class="cta-or-line"></div>
+          </div>
+
+          <a href="tel:+17078884635" class="cta-phone-block">
+            <span class="cta-phone-kicker">Call or Text Us</span>
+            <span class="cta-phone-digits">(707) 888-4635</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-photo-frame">
+          <img
+            class="hero-job-img"
+            src="./assets/trimmer.jpeg"
+            alt="Canopy Arborists owner and certified tree-care crew pruning oak tree in Healdsburg, CA"
+          />
+          <img
+            class="hero-emblem-badge"
+            src="./assets/logo.jpg"
+            alt="Canopy Arborists Emblem"
+          />
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       SECTION 2: WHY CANOPY ARBORISTS VS. UNINSURED CREWS (#why-choose)
+       ======================================================================== -->
+  <section id="why-choose" class="section" style="background-color: #E8F0E2;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-h2">
+          Why Canopy Arborists <span class="section-h2-olive">vs. Uninsured Crews</span>
+        </h2>
+        <p class="section-lead">
+          Canopy Arborists delivers safe tree trimming, controlled removals, and complete stump grinding across Healdsburg, Santa Rosa, Windsor, Petaluma, Sebastopol, and Cloverdale with upfront pricing and a spotless finish.
+        </p>
+      </div>
+
+      <div class="vs-wrapper">
+        <!-- Left Column: Uninsured / Low-Ball Crews -->
+        <div class="vs-col vs-col--other">
+          <div class="vs-col-head">
+            <h3 class="vs-col-title">Uninsured / Low-Ball Crews</h3>
+          </div>
+          <ul class="vs-list">
+            <li><span class="vs-icon-x" aria-hidden="true">✕</span><span>Hidden haul-away &amp; stump grinding add-ons</span></li>
+            <li><span class="vs-icon-x" aria-hidden="true">✕</span><span>Blind limb drops risking roofs &amp; landscaping</span></li>
+            <li><span class="vs-icon-x" aria-hidden="true">✕</span><span>Days-long waits just to get a quote</span></li>
+            <li><span class="vs-icon-x" aria-hidden="true">✕</span><span>Brush piles &amp; surface roots left behind</span></li>
+          </ul>
+        </div>
+
+        <!-- Right Column: Canopy Arborists (Highlighted White Card + Emblem) -->
+        <div class="vs-col vs-col--canopy">
+          <div class="vs-col-head">
+            <h3 class="vs-col-title">Canopy Arborists</h3>
+            <img src="./assets/logo-header.png" alt="Canopy Arborists" class="vs-emblem" />
+          </div>
+          <ul class="vs-list">
+            <li><span class="vs-icon-check" aria-hidden="true">✓</span><span>Upfront written pricing — zero surprises</span></li>
+            <li><span class="vs-icon-check" aria-hidden="true">✓</span><span>Controlled rigging &amp; preservation-first care</span></li>
+            <li><span class="vs-icon-check" aria-hidden="true">✓</span><span>Same-day free estimates in Sonoma County</span></li>
+            <li><span class="vs-icon-check" aria-hidden="true">✓</span><span>Big stump, big roots, spotless clean finish</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 3: CORE SERVICES (#services) — 3 + 2 CENTERED GRID & MOBILE SLIDER
+       ======================================================================== -->
+  <section id="services" class="section section--white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-h2">Our Tree Care <span class="section-h2-olive">Services</span></h2>
+        <p class="section-lead">
+          Canopy Arborists delivers safe tree removal, structural pruning, stump grinding, and arborist consultations across Healdsburg and Sonoma County with honest pricing and a spotless finish.
+        </p>
+      </div>
+
+      <div id="servicesSlider" class="services-grid">
+        <article class="service-card">
+          <div class="service-card-img-wrap">
+            <img src="./assets/hero-arborist.jpg" alt="Tree trimming and structural pruning in Healdsburg" />
+          </div>
+          <h3 class="service-card-h3">Tree Trimming &amp; Pruning</h3>
+          <p class="service-card-points">
+            Remove deadwood, manage overgrowth away from rooflines and power lines, and improve structural balance to keep mature oaks and landscape trees healthy across Healdsburg and Sonoma County. Our crew shapes every canopy cleanly with full branch haul-away.
+          </p>
+          <button type="button" class="btn-card-quote" onclick="selectServiceAndScroll('Tree Trimming &amp; Pruning')">
+            Get a Quote
+          </button>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-img-wrap">
+            <img src="./assets/tree-care-crew.jpg" alt="Safe residential tree removal crew in Sonoma County" />
+          </div>
+          <h3 class="service-card-h3">Tree Removal &amp; Safety</h3>
+          <p class="service-card-points">
+            Careful risk assessment and controlled sectional rigging for severely damaged, diseased, or hazardous trees near homes, fences, and driveways. Every removal follows a clear safety plan with thorough debris clearing so your property stays protected.
+          </p>
+          <button type="button" class="btn-card-quote" onclick="selectServiceAndScroll('Tree Removal &amp; Safety')">
+            Get a Quote
+          </button>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-img-wrap">
+            <img src="./assets/stump-grinding.jpg" alt="Freshly ground tree stump and clean lawn finish in Healdsburg" />
+          </div>
+          <h3 class="service-card-h3">Stump Grinding</h3>
+          <p class="service-card-points">
+            Big stump, big roots, clean finish. We grind stumps and exposed surface roots cleanly below grade so you can reclaim usable lawn space, prevent unwanted regrowth, eliminate tripping hazards, and keep wood-boring pests away from your yard.
+          </p>
+          <button type="button" class="btn-card-quote" onclick="selectServiceAndScroll('Stump Grinding')">
+            Get a Quote
+          </button>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card-img-wrap">
+            <img src="./assets/arborist-consultation.jpg" alt="Certified arborist inspecting oak tree bark and canopy in Healdsburg" />
+          </div>
+          <h3 class="service-card-h3">Certified Arborist Consultations</h3>
+          <p class="service-card-points">
+            Preservation-first evaluations for tree health, pest and disease diagnosis, structural hazard risk assessments, and long-term plant health care across residential estates and vineyards. We give you honest, science-backed guidance before any cut is made.
+          </p>
+          <button type="button" class="btn-card-quote" onclick="selectServiceAndScroll('Certified Arborist Consultations')">
+            Get a Quote
+          </button>
+        </article>
+      </div>
+
+      <div class="mobile-slider-controls" aria-label="Service Carousel Controls">
+        <button type="button" class="slider-arrow-btn" onclick="stepServiceSlide(-1)" aria-label="Previous service">←</button>
+        <div class="slider-dots" id="serviceSliderDots">
+          <button type="button" class="slider-dot is-active" onclick="goToServiceSlide(0)" aria-label="Slide 1"></button>
+          <button type="button" class="slider-dot" onclick="goToServiceSlide(1)" aria-label="Slide 2"></button>
+          <button type="button" class="slider-dot" onclick="goToServiceSlide(2)" aria-label="Slide 3"></button>
+          <button type="button" class="slider-dot" onclick="goToServiceSlide(3)" aria-label="Slide 4"></button>
+        </div>
+        <button type="button" class="slider-arrow-btn" onclick="stepServiceSlide(1)" aria-label="Next service">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 4: ABOUT CANOPY ARBORISTS (#about)
+       ======================================================================== -->
+  <section id="about" class="section" style="background-color: #E8F0E2;">
+    <div class="container">
+      <div class="split-12 split-12--reversed">
+        <div class="split-photo-box split-photo-box--logo">
+          <img
+            src="./assets/logo-header.png"
+            alt="Canopy Arborists Logo"
+          />
+        </div>
+
+        <div class="split-centered-col">
+          <h2 class="section-h2">A Tree Company <span class="section-h2-olive">You Can Trust</span></h2>
+          <div class="about-subhead">Healdsburg &amp; Sonoma County Tree Care</div>
+
+          <div class="about-copy">
+            <p>
+              Canopy Arborists delivers safe, thoughtful tree trimming, controlled removals, and complete stump grinding for homeowners, estates, and vineyards across Sonoma County.
+            </p>
+            <p>
+              We put tree preservation and property safety first. From careful canopy pruning to grinding out deep stumps and heavy roots for a clean finish, every job is backed by clear communication, dependable scheduling, and thorough site cleanup.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       SECTION 5: FAST-TRACK ESTIMATE (Light Section, Dark-Green Form Card Only)
+       ======================================================================== -->
+  <section id="quote-form" class="section section--white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="billboard-h2">
+          <span class="billboard-top">Fast-Track Your Tree</span>
+          <span class="billboard-sub">estimate</span>
+        </h2>
+        <p class="section-lead">
+          Request your free estimate in under 60 seconds with zero obligation. Canopy Arborists serves Healdsburg, Santa Rosa, Windsor, Petaluma, Sebastopol, and Cloverdale.
+        </p>
+      </div>
+
+      <div class="quote-flow-wrap">
+        <!-- 1. Dark-Green 3-Step Estimate Card -->
+        <form id="estimateForm" class="quote-card" novalidate>
+          <input type="text" name="company_website" class="sr-only" tabindex="-1" autocomplete="off" />
+
+          <div class="step-progress-head">
+            <span id="stepLabel1" class="step-label is-active">
+              <span class="step-badge">1</span>
+              <span>Service</span>
+            </span>
+            <span id="stepLabel2" class="step-label">
+              <span class="step-badge">2</span>
+              <span>Contact</span>
+            </span>
+            <span id="stepLabel3" class="step-label">
+              <span class="step-badge">3</span>
+              <span>Property</span>
+            </span>
+          </div>
+          <div class="step-track">
+            <div id="stepFill" class="step-fill"></div>
+          </div>
+
+          <!-- Step 1: Select Service -->
+          <div id="stepPanel1" class="step-panel is-active">
+            <div class="step-title-row">
+              <h3 class="quote-card-h3">1. Select Your Tree Service</h3>
+              <span class="step-chip">1 Click</span>
+            </div>
+            <p class="quote-card-sub">Click your preferred tree care service option below.</p>
+
+            <div class="service-select-grid" role="radiogroup" aria-label="Select Tree Service">
+              <label class="service-option-card is-selected">
+                <input type="radio" name="serviceType" value="Tree Trimming &amp; Pruning" class="sr-only" checked />
+                <span class="service-option-radio">✓</span>
+                <span>
+                  <span class="service-option-title">Tree Trimming &amp; Pruning</span>
+                  <span class="service-option-desc">Deadwood removal, clearance &amp; canopy health</span>
+                </span>
+              </label>
+
+              <label class="service-option-card">
+                <input type="radio" name="serviceType" value="Tree Removal &amp; Safety" class="sr-only" />
+                <span class="service-option-radio">✓</span>
+                <span>
+                  <span class="service-option-title">Tree Removal &amp; Safety</span>
+                  <span class="service-option-desc">Controlled rigging for hazardous or dead trees</span>
+                </span>
+              </label>
+
+              <label class="service-option-card">
+                <input type="radio" name="serviceType" value="Stump Grinding" class="sr-only" />
+                <span class="service-option-radio">✓</span>
+                <span>
+                  <span class="service-option-title">Stump Grinding</span>
+                  <span class="service-option-desc">Big stump, big roots, clean below-grade finish</span>
+                </span>
+              </label>
+
+              <label class="service-option-card">
+                <input type="radio" name="serviceType" value="Certified Arborist Consultations" class="sr-only" />
+                <span class="service-option-radio">✓</span>
+                <span>
+                  <span class="service-option-title">Arborist &amp; Emergency Care</span>
+                  <span class="service-option-desc">Tree health risk checks &amp; storm limb clearing</span>
+                </span>
+              </label>
+            </div>
+
+            <label class="urgent-toggle-row">
+              <input type="checkbox" id="urgentEmergency" name="urgentEmergency" />
+              <span>Urgent storm / fallen limb emergency? Check for priority dispatch.</span>
+            </label>
+
+            <div class="form-actions">
+              <button type="button" class="btn-step-next" onclick="goToStep(2)">Next: Your Contact →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Contact Details -->
+          <div id="stepPanel2" class="step-panel">
+            <div class="step-title-row">
+              <h3 class="quote-card-h3">2. Your Contact Details</h3>
+              <span class="step-chip">Step 2 of 3</span>
+            </div>
+            <p class="quote-card-sub">Where should we call, text, or email your free estimate?</p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="clientName" class="form-label">Full Name *</label>
+                <input id="clientName" name="clientName" type="text" class="form-input" placeholder="Your name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="clientPhone" class="form-label">Phone Number *</label>
+                <input id="clientPhone" name="clientPhone" type="tel" class="form-input" placeholder="(707) 555-0199" required />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="clientEmail" class="form-label">Email Address</label>
+                <input id="clientEmail" name="clientEmail" type="email" class="form-input" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-step-back" onclick="goToStep(1)">← Back</button>
+              <button type="button" class="btn-step-next" onclick="validateStep2AndNext()">Next: Property →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Property & Photo -->
+          <div id="stepPanel3" class="step-panel">
+            <div class="step-title-row">
+              <h3 class="quote-card-h3">3. Property &amp; Photo (Optional)</h3>
+              <span class="step-chip">Step 3 of 3</span>
+            </div>
+            <p class="quote-card-sub">Select your Sonoma County city and optionally attach a photo of the tree or stump.</p>
+
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label for="clientCity" class="form-label">City in Sonoma County *</label>
+                <select id="clientCity" name="clientCity" class="form-select" required>
+                  <option value="Healdsburg">Healdsburg</option>
+                  <option value="Santa Rosa">Santa Rosa</option>
+                  <option value="Windsor">Windsor</option>
+                  <option value="Petaluma">Petaluma</option>
+                  <option value="Sebastopol">Sebastopol</option>
+                  <option value="Cloverdale">Cloverdale</option>
+                  <option value="Other Sonoma County Area">Other Sonoma County Area</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <span class="form-label">Tree or Stump Photo (Optional)</span>
+                <label for="treePhoto" class="photo-upload-label">
+                  <span class="photo-file-status" id="photoFileName">Attach a photo to help speed up your estimate</span>
+                  <span class="photo-upload-btn">Choose Photo</span>
+                  <input id="treePhoto" name="treePhoto" type="file" accept="image/*" class="sr-only" />
+                </label>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="projectNotes" class="form-label">Project Details (Optional)</label>
+                <textarea id="projectNotes" name="projectNotes" rows="2" class="form-textarea" placeholder="Example: 1 large stump in front yard, or oak branches near roof."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-step-back" onclick="goToStep(2)">← Back</button>
+              <button type="submit" class="btn-step-next">Request Free Estimate</button>
+            </div>
+          </div>
+
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+
+        <!-- 2. — OR — Divider -->
+        <div class="quote-or-divider" aria-hidden="true">
+          <span class="quote-or-line"></span>
+          <span>or</span>
+          <span class="quote-or-line"></span>
+        </div>
+
+        <!-- 3. Direct Call Strip Below Form -->
+        <div class="direct-call-strip">
+          <div class="direct-call-left">
+            <div class="direct-call-icon" aria-hidden="true">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1c-9.39 0-17-7.61-17-17a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="direct-call-title">Prefer to Call Directly?</span>
+              <span class="direct-call-sub">Direct line to Canopy Arborists &bull; Healdsburg &amp; Sonoma County</span>
+            </div>
+          </div>
+
+          <a href="tel:+17078884635" class="btn-direct-call">Call (707) 888-4635</a>
+        </div>
+
+        <!-- 4. Bottom 3 Trust Tiles -->
+        <div class="quote-trust-tiles">
+          <div class="quote-trust-tile"><span>✓</span><span>Same-Day Quotes</span></div>
+          <div class="quote-trust-tile"><span>✓</span><span>Upfront Written Pricing</span></div>
+          <div class="quote-trust-tile"><span>✓</span><span>Clean Yard Guarantee</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 6: REVIEWS (#reviews)
+       [PLACEHOLDER: Replace with verified Google/Facebook reviews from client]
+       ======================================================================== -->
+  <section id="reviews" class="section" style="background-color: #E8F0E2;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-h2">
+          Homeowner <span class="section-h2-rect-highlight">Reviews</span>
+        </h2>
+        <p class="section-lead">
+          Feedback from property owners across Healdsburg and Sonoma County.
+        </p>
+      </div>
+    </div>
+
+    <div class="reviews-marquee">
+      <!-- Row 1: Right to Left -->
+      <div class="reviews-row">
+        <div class="reviews-track reviews-track--left">
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Big stump, big roots, and they left the lawn completely clean. Quick turnaround from estimate to finished yard."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Homeowner</span>
+              <p class="review-city">Stump Grinding &amp; Cleanup (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Carefully pruned our mature oaks away from the roofline without stressing the canopy. Very clear communication."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Windsor Property Owner</span>
+              <p class="review-city">Tree Trimming &amp; Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Fast help after winter winds dropped a heavy limb across our driveway. Safe crew and straightforward pricing."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Resident</span>
+              <p class="review-city">Emergency Tree Service (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Honest arborist evaluation saved our heritage oak instead of pushing an unnecessary removal. Spotless cleanup."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Sebastopol Homeowner</span>
+              <p class="review-city">Arborist Consultation (Sample Layout)</p>
+            </div>
+          </article>
+
+          <!-- Duplicate Set 1 for Seamless Loop -->
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Big stump, big roots, and they left the lawn completely clean. Quick turnaround from estimate to finished yard."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Homeowner</span>
+              <p class="review-city">Stump Grinding &amp; Cleanup (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Carefully pruned our mature oaks away from the roofline without stressing the canopy. Very clear communication."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Windsor Property Owner</span>
+              <p class="review-city">Tree Trimming &amp; Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Fast help after winter winds dropped a heavy limb across our driveway. Safe crew and straightforward pricing."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Resident</span>
+              <p class="review-city">Emergency Tree Service (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Honest arborist evaluation saved our heritage oak instead of pushing an unnecessary removal. Spotless cleanup."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Sebastopol Homeowner</span>
+              <p class="review-city">Arborist Consultation (Sample Layout)</p>
+            </div>
+          </article>
+
+          <!-- Extra Seamless Sets for Wide Screens (4x4 = 16 Cards, Exact 50% Loop) -->
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Big stump, big roots, and they left the lawn completely clean. Quick turnaround from estimate to finished yard."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Homeowner</span>
+              <p class="review-city">Stump Grinding &amp; Cleanup (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Carefully pruned our mature oaks away from the roofline without stressing the canopy. Very clear communication."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Windsor Property Owner</span>
+              <p class="review-city">Tree Trimming &amp; Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Fast help after winter winds dropped a heavy limb across our driveway. Safe crew and straightforward pricing."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Resident</span>
+              <p class="review-city">Emergency Tree Service (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Honest arborist evaluation saved our heritage oak instead of pushing an unnecessary removal. Spotless cleanup."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Sebastopol Homeowner</span>
+              <p class="review-city">Arborist Consultation (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Big stump, big roots, and they left the lawn completely clean. Quick turnaround from estimate to finished yard."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Homeowner</span>
+              <p class="review-city">Stump Grinding &amp; Cleanup (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Carefully pruned our mature oaks away from the roofline without stressing the canopy. Very clear communication."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Windsor Property Owner</span>
+              <p class="review-city">Tree Trimming &amp; Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Fast help after winter winds dropped a heavy limb across our driveway. Safe crew and straightforward pricing."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Resident</span>
+              <p class="review-city">Emergency Tree Service (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Honest arborist evaluation saved our heritage oak instead of pushing an unnecessary removal. Spotless cleanup."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Sebastopol Homeowner</span>
+              <p class="review-city">Arborist Consultation (Sample Layout)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Row 2: Left to Right -->
+      <div class="reviews-row">
+        <div class="reviews-track reviews-track--right">
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Controlled rigging brought down a dead pine right next to our fence without touching a single post or shrub."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Petaluma Homeowner</span>
+              <p class="review-city">Tree Removal &amp; Safety (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Same-day estimate and exact price we were quoted. No surprise haul-away fees and the driveway was swept clean."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Cloverdale Resident</span>
+              <p class="review-city">Canopy Thinning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Ground out three massive redwood stumps and surface roots in one afternoon. Ready for new sod right away."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Vineyard</span>
+              <p class="review-city">Stump Grinding (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs" aria-label="5 out of 5 stars">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Cleared overgrown limbs off our garage roof and opened up sunlight for the whole backyard. Super respectful crew."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Homeowner</span>
+              <p class="review-city">Defensible Space Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <!-- Duplicate Set 2 for Seamless Loop -->
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Controlled rigging brought down a dead pine right next to our fence without touching a single post or shrub."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Petaluma Homeowner</span>
+              <p class="review-city">Tree Removal &amp; Safety (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Same-day estimate and exact price we were quoted. No surprise haul-away fees and the driveway was swept clean."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Cloverdale Resident</span>
+              <p class="review-city">Canopy Thinning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Ground out three massive redwood stumps and surface roots in one afternoon. Ready for new sod right away."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Vineyard</span>
+              <p class="review-city">Stump Grinding (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Cleared overgrown limbs off our garage roof and opened up sunlight for the whole backyard. Super respectful crew."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Homeowner</span>
+              <p class="review-city">Defensible Space Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <!-- Extra Seamless Sets for Wide Screens (4x4 = 16 Cards, Exact 50% Loop) -->
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Controlled rigging brought down a dead pine right next to our fence without touching a single post or shrub."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Petaluma Homeowner</span>
+              <p class="review-city">Tree Removal &amp; Safety (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Same-day estimate and exact price we were quoted. No surprise haul-away fees and the driveway was swept clean."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Cloverdale Resident</span>
+              <p class="review-city">Canopy Thinning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Ground out three massive redwood stumps and surface roots in one afternoon. Ready for new sod right away."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Vineyard</span>
+              <p class="review-city">Stump Grinding (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Cleared overgrown limbs off our garage roof and opened up sunlight for the whole backyard. Super respectful crew."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Homeowner</span>
+              <p class="review-city">Defensible Space Pruning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Controlled rigging brought down a dead pine right next to our fence without touching a single post or shrub."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Petaluma Homeowner</span>
+              <p class="review-city">Tree Removal &amp; Safety (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Same-day estimate and exact price we were quoted. No surprise haul-away fees and the driveway was swept clean."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Cloverdale Resident</span>
+              <p class="review-city">Canopy Thinning (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Ground out three massive redwood stumps and surface roots in one afternoon. Ready for new sod right away."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Healdsburg Vineyard</span>
+              <p class="review-city">Stump Grinding (Sample Layout)</p>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div>
+              <div class="review-stars-row">
+                <span class="review-stars-glyphs">★★★★★</span>
+                <span>(5.0)</span>
+              </div>
+              <p class="review-quote">
+                "Cleared overgrown limbs off our garage roof and opened up sunlight for the whole backyard. Super respectful crew."
+              </p>
+            </div>
+            <div>
+              <span class="review-name-tag">Santa Rosa Homeowner</span>
+              <p class="review-city">Defensible Space Pruning (Sample Layout)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 7: FAQ ACCORDION (#faq)
+       ======================================================================== -->
+  <section id="faq" class="section section--white">
+    <div class="container-narrow">
+      <div class="section-header">
+        <h2 class="section-h2">Frequently Asked <span class="section-h2-olive">Questions</span></h2>
+        <p class="section-lead">
+          Straight answers on free estimates, stump grinding, tree preservation, and Sonoma County scheduling.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3 class="faq-question">Are estimates really free and no-obligation?</h3>
+          <p class="faq-answer">
+            Yes. Call or text (707) 888-4635 or submit the form above to schedule an on-site look. We provide a clear scope and upfront price before any work begins.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 class="faq-question">Do you haul away branches and clean up after stump grinding?</h3>
+          <p class="faq-answer">
+            Every job prioritizes a clean finish. We grind stumps and surface roots thoroughly and leave your driveway, walkways, and yard tidy.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 class="faq-question">Can you check whether a tree needs removal or just pruning?</h3>
+          <p class="faq-answer">
+            Yes. We emphasize tree preservation first and provide certified arborist consultations to evaluate tree health, disease, and risk before recommending removal.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 class="faq-question">Which cities around Healdsburg do you serve?</h3>
+          <p class="faq-answer">
+            We serve Healdsburg and surrounding Sonoma County communities including Santa Rosa, Windsor, Petaluma, Sebastopol, and Cloverdale.
+          </p>
+        </article>
+      </div>
+
+      <div class="faq-help-banner">
+        <div>
+          <h3 style="font-family: var(--font-heading); font-weight: 700; font-size: 1.12rem; color: var(--color-primary);">
+            Need immediate help with a fallen limb or estimate?
+          </h3>
+          <p style="font-size: 0.9rem; color: var(--color-ink-muted); margin-top: 0.2rem;">
+            Email michelle@canopyarborists.com or call/text directly.
+          </p>
+        </div>
+        <a href="tel:+17078884635" class="btn-direct-call">Call (707) 888-4635</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER (Page Light Sage #E3ECDC)
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- Desktop / Tablet Full Footer -->
+      <div class="footer-desktop">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-row">
+              <img src="./assets/logo.jpg" alt="Canopy Arborists Logo" class="footer-logo" />
+              <div>
+                <div style="font-family: var(--font-display); font-weight: 800; font-size: 1.55rem; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.02; color: var(--color-primary-hover);">
+                  Canopy Arborists
+                </div>
+                <div style="font-family: var(--font-accent); font-weight: 700; font-size: 0.78rem; color: var(--color-secondary); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 0.25rem;">
+                  Healdsburg &amp; Sonoma County
+                </div>
+              </div>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--color-ink-muted); max-width: 34ch;">
+              Professional tree trimming, safe tree removal, stump grinding, and certified arborist consultations. Big stump, big roots, clean finish.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Tree Care Services</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#why-choose">Why Canopy Arborists</a></li>
+              <li><a href="#quote-form">Free Estimate &amp; Areas</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Service Area</h4>
+            <ul class="footer-links">
+              <li>Healdsburg, CA</li>
+              <li>Santa Rosa, CA</li>
+              <li>Windsor, CA</li>
+              <li>Petaluma, CA</li>
+              <li>Sebastopol, CA</li>
+              <li>Cloverdale, CA</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Direct Contact</h4>
+            <a href="tel:+17078884635" class="footer-cta-btn">Call or Text (707) 888-4635</a>
+            <a
+              href="https://www.facebook.com/profile.php?id=100069085748689"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-fb-btn"
+              aria-label="Canopy Arborists on Facebook"
+              title="Facebook"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12.07C22 6.51 17.52 2 12 2S2 6.51 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.25.2 2.25.2v2.48h-1.27c-1.25 0-1.64.78-1.64 1.58v1.87h2.79l-.45 2.9h-2.34V22c4.78-.75 8.44-4.91 8.44-9.93z" />
+              </svg>
+            </a>
+            <p style="font-size: 0.82rem; color: var(--color-ink-muted); margin-top: 0.65rem;">
+              Email: <a href="mailto:michelle@canopyarborists.com" style="color: var(--color-primary-hover); font-weight: 600;">michelle@canopyarborists.com</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Canopy Arborists. Serving Healdsburg &amp; Sonoma County, CA.</span>
+          <span>Tree Cutting &bull; Pruning &bull; Stump Grinding &bull; Arborist Care</span>
+        </div>
+      </div>
+
+      <!-- Mobile-Only Short Footer (Logo + 3 Items) -->
+      <div class="footer-mobile-compact">
+        <a href="#top" aria-label="Canopy Arborists Home">
+          <img src="./assets/logo-header.png" alt="Canopy Arborists" class="footer-mobile-logo" />
+        </a>
+
+        <div class="footer-mobile-items">
+          <a href="tel:+17078884635" class="footer-contact-link">(707) 888-4635</a>
+          <a href="mailto:michelle@canopyarborists.com" class="footer-contact-link">michelle@canopyarborists.com</a>
+          <a
+            href="https://www.facebook.com/profile.php?id=100069085748689"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-fb-btn"
+            aria-label="Canopy Arborists on Facebook"
+            title="Facebook"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 12.07C22 6.51 17.52 2 12 2S2 6.51 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.25.2 2.25.2v2.48h-1.27c-1.25 0-1.64.78-1.64 1.58v1.87h2.79l-.45 2.9h-2.34V22c4.78-.75 8.44-4.91 8.44-9.93z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT: MENU, SERVICE SLIDER, 1-SCREEN FORM, PHOTO UPLOAD, FAQ
+       ======================================================================== -->
+  <script>
+    function toggleMobileMenu() {
+      var drawer = document.getElementById('mobileDrawer');
+      var btn = document.getElementById('mobileMenuBtn');
+      var isOpen = drawer.classList.toggle('is-open');
+      if (btn) {
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      }
+    }
+
+    function selectServiceAndScroll(serviceName) {
+      var targetService = serviceName;
+      var urgentBox = document.getElementById('urgentEmergency');
+      if (serviceName === 'Emergency Tree Services') {
+        targetService = 'Certified Arborist Consultations';
+        if (urgentBox) urgentBox.checked = true;
+      } else if (urgentBox) {
+        urgentBox.checked = false;
+      }
+      var radios = document.querySelectorAll('input[name="serviceType"]');
+      radios.forEach(function (radio) {
+        var card = radio.closest('.service-option-card');
+        if (radio.value === targetService) {
+          radio.checked = true;
+          card.classList.add('is-selected');
+        } else {
+          card.classList.remove('is-selected');
+        }
+      });
+      goToStep(2);
+      document.getElementById('quote-form').scrollIntoView({ behavior: 'smooth' });
+      var nameInput = document.getElementById('clientName');
+      if (nameInput) {
+        setTimeout(function () { nameInput.focus(); }, 450);
+      }
+    }
+
+    function goToStep(stepNumber) {
+      var panels = [
+        document.getElementById('stepPanel1'),
+        document.getElementById('stepPanel2'),
+        document.getElementById('stepPanel3')
+      ];
+      var labels = [
+        document.getElementById('stepLabel1'),
+        document.getElementById('stepLabel2'),
+        document.getElementById('stepLabel3')
+      ];
+      var fill = document.getElementById('stepFill');
+      var feedback = document.getElementById('formFeedback');
+      feedback.className = 'form-feedback';
+      feedback.textContent = '';
+
+      panels.forEach(function (panel, idx) {
+        panel.classList.toggle('is-active', idx + 1 === stepNumber);
+      });
+      labels.forEach(function (label, idx) {
+        label.classList.toggle('is-active', idx + 1 <= stepNumber);
+      });
+
+      if (fill) {
+        fill.style.width = (stepNumber / 3) * 100 + '%';
+      }
+    }
+
+    function validateStep2AndNext() {
+      var name = document.getElementById('clientName').value.trim();
+      var phone = document.getElementById('clientPhone').value.trim();
+      var feedback = document.getElementById('formFeedback');
+
+      if (!name || !phone) {
+        goToStep(2);
+        feedback.className = 'form-feedback is-error';
+        feedback.textContent = 'Please enter both your name and phone number so we can reach you.';
+        return;
+      }
+      goToStep(3);
+    }
+
+    document.querySelectorAll('.service-option-card').forEach(function (card) {
+      card.addEventListener('click', function () {
+        document.querySelectorAll('.service-option-card').forEach(function (c) {
+          c.classList.remove('is-selected');
+        });
+        card.classList.add('is-selected');
+        var input = card.querySelector('input[type="radio"]');
+        if (input) input.checked = true;
+      });
+    });
+
+    var photoInput = document.getElementById('treePhoto');
+    var photoStatus = document.getElementById('photoFileName');
+    if (photoInput && photoStatus) {
+      photoInput.addEventListener('change', function () {
+        if (photoInput.files && photoInput.files.length > 0) {
+          photoStatus.textContent = 'Selected: ' + photoInput.files[0].name;
+        } else {
+          photoStatus.textContent = 'Attach a photo to help speed up your estimate';
+        }
+      });
+    }
+
+    document.getElementById('estimateForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var form = e.target;
+      if (form.company_website && form.company_website.value) return;
+
+      var service = form.querySelector('input[name="serviceType"]:checked').value;
+      var urgentBox = document.getElementById('urgentEmergency');
+      if (urgentBox && urgentBox.checked) {
+        service += ' (Priority Storm / Emergency)';
+      }
+      var name = document.getElementById('clientName').value.trim();
+      var phone = document.getElementById('clientPhone').value.trim();
+      var email = document.getElementById('clientEmail').value.trim();
+      var city = document.getElementById('clientCity').value;
+      var notes = document.getElementById('projectNotes').value.trim();
+      var photoName = (photoInput && photoInput.files && photoInput.files[0]) ? photoInput.files[0].name : 'None attached';
+      var feedback = document.getElementById('formFeedback');
+
+      if (!name || !phone) {
+        goToStep(2);
+        feedback.className = 'form-feedback is-error';
+        feedback.textContent = 'Please enter both your name and phone number so we can reach you.';
+        return;
+      }
+
+      var subject = encodeURIComponent('Free Estimate Request: ' + service + ' (' + city + ')');
+      var body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Phone: ' + phone + '\n' +
+        'Email: ' + (email || 'Not provided') + '\n' +
+        'City: ' + city + '\n' +
+        'Service: ' + service + '\n' +
+        'Photo: ' + photoName + '\n' +
+        'Details: ' + (notes || 'None')
+      );
+
+      feedback.className = 'form-feedback is-success';
+      feedback.innerHTML =
+        'Thank you, ' + name.replace(/</g, '&lt;') + '. Your request for <strong>' + service.replace(/</g, '&lt;') + '</strong> in <strong>' + city.replace(/</g, '&lt;') + '</strong> is ready. ' +
+        '<a href="mailto:michelle@canopyarborists.com?subject=' + subject + '&amp;body=' + body + '" style="text-decoration:underline;">Send directly via email</a> or call/text <a href="tel:+17078884635" style="text-decoration:underline;">(707) 888-4635</a>.';
+    });
+
+
+    var currentServiceSlide = 0;
+    var servicesSlider = document.getElementById('servicesSlider');
+    var serviceDots = document.querySelectorAll('#serviceSliderDots .slider-dot');
+
+    function updateServiceDots(index) {
+      currentServiceSlide = Math.max(0, Math.min(3, index));
+      serviceDots.forEach(function (dot, i) {
+        dot.classList.toggle('is-active', i === currentServiceSlide);
+      });
+    }
+
+    function goToServiceSlide(index) {
+      if (!servicesSlider) return;
+      var cards = servicesSlider.querySelectorAll('.service-card');
+      if (!cards[index]) return;
+      cards[index].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      updateServiceDots(index);
+    }
+
+    function stepServiceSlide(delta) {
+      var next = (currentServiceSlide + delta + 4) % 4;
+      goToServiceSlide(next);
+    }
+
+    if (servicesSlider) {
+      servicesSlider.addEventListener('scroll', function () {
+        if (window.innerWidth > 767) return;
+        var cardWidth = servicesSlider.scrollWidth / 4;
+        var idx = Math.round(servicesSlider.scrollLeft / cardWidth);
+        updateServiceDots(idx);
+      });
+    }
+
+    (function syncHeroSquareHeight() {
+      var heroLeft = document.querySelector('.hero-left');
+      var heroFrame = document.querySelector('.hero-photo-frame');
+      if (!heroLeft || !heroFrame) return;
+
+      function update() {
+        if (window.innerWidth <= 1024) {
+          heroFrame.style.removeProperty('--hero-square-size');
+          return;
+        }
+        var heroRight = heroFrame.parentElement;
+        var topOffset = heroRight ? parseFloat(getComputedStyle(heroRight).paddingTop) || 0 : 0;
+        var h = Math.round((heroLeft.getBoundingClientRect().height - topOffset) * 0.92);
+        if (h > 0) heroFrame.style.setProperty('--hero-square-size', h + 'px');
+      }
+
+      update();
+      if (window.ResizeObserver) {
+        new ResizeObserver(update).observe(heroLeft);
+      }
+      window.addEventListener('resize', update);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(update);
+      }
+    })();
+  </script>
+
+  <!-- ========================================================================
+       CUSTOM N8N CHAT WIDGET (Connected to Webhook)
+       ======================================================================== -->
+  <button
+    type="button"
+    id="chatFab"
+    class="chat-fab"
+    onclick="toggleChatPanel()"
+    aria-expanded="false"
+    aria-controls="chatPanel"
+    aria-label="Open Canopy Arborists Chat"
+  >
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8M8 14h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+    <span>Ask Arborist</span>
+  </button>
+
+  <section id="chatPanel" class="chat-panel" aria-label="Canopy Arborists Virtual Assistant">
+    <div class="chat-head">
+      <div class="chat-head-left">
+        <img src="./assets/logo.jpg" alt="Canopy Arborists" class="chat-head-logo" />
+        <div>
+          <span class="chat-head-title">Canopy Arborists</span>
+          <span class="chat-head-sub">Healdsburg &amp; Sonoma County</span>
+        </div>
+      </div>
+      <button type="button" class="chat-close-btn" onclick="toggleChatPanel()" aria-label="Close Chat">&times;</button>
+    </div>
+
+    <div id="chatMessages" class="chat-messages" aria-live="polite">
+      <div class="chat-msg chat-msg--bot">
+        Hi! Need tree trimming, removal, stump grinding, or storm help in Healdsburg or Sonoma County? Ask anything or request a free estimate.
+      </div>
+    </div>
+
+    <div id="chatQuickRow" class="chat-quick-row">
+      <button type="button" class="chat-quick-btn" onclick="sendQuickChat('I need a free estimate')">Free Estimate</button>
+      <button type="button" class="chat-quick-btn" onclick="sendQuickChat('Tell me about stump grinding')">Stump Grinding</button>
+      <button type="button" class="chat-quick-btn" onclick="sendQuickChat('I have an emergency tree issue')">Emergency Help</button>
+    </div>
+
+    <form id="chatForm" class="chat-form">
+      <input
+        id="chatInput"
+        type="text"
+        class="chat-input"
+        placeholder="Type your tree care question..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="chatSendBtn" class="chat-send-btn">Send</button>
+    </form>
+  </section>
+
+  <script>
+    (function initCanopyChat() {
+      var WEBHOOK_URL = 'https://n8n-dsxp.srv2143067.hstgr.cloud/webhook/canopy-chat';
+      var panel = document.getElementById('chatPanel');
+      var fab = document.getElementById('chatFab');
+      var messagesEl = document.getElementById('chatMessages');
+      var quickRow = document.getElementById('chatQuickRow');
+      var form = document.getElementById('chatForm');
+      var input = document.getElementById('chatInput');
+      var sendBtn = document.getElementById('chatSendBtn');
+
+      var sessionId = sessionStorage.getItem('canopy_chat_session');
+      if (!sessionId) {
+        sessionId = 'canopy-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
+        sessionStorage.setItem('canopy_chat_session', sessionId);
+      }
+
+      window.toggleChatPanel = function () {
+        var isOpen = panel.classList.toggle('is-open');
+        fab.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (isOpen && input) {
+          setTimeout(function () { input.focus(); }, 120);
+        }
+      };
+
+      function appendMessage(text, role) {
+        var div = document.createElement('div');
+        div.className = 'chat-msg ' + (role === 'user' ? 'chat-msg--user' : 'chat-msg--bot');
+        div.textContent = text;
+        messagesEl.appendChild(div);
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+        return div;
+      }
+
+      async function sendToN8n(text) {
+        if (!text) return;
+        if (quickRow) quickRow.style.display = 'none';
+        appendMessage(text, 'user');
+        input.value = '';
+        sendBtn.disabled = true;
+
+        var typingEl = appendMessage('Typing...', 'bot');
+
+        try {
+          var res = await fetch(WEBHOOK_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: text, sessionId: sessionId })
+          });
+
+          if (!res.ok) {
+            throw new Error('HTTP ' + res.status);
+          }
+
+          var data = await res.json();
+          var item = Array.isArray(data) ? data[0] : data;
+          var replyText = (item && (item.reply || item.output || item.text || item.message)) ||
+            'Thanks for reaching out! Please call or text us at (707) 888-4635 for a fast free estimate.';
+
+          typingEl.textContent = replyText;
+        } catch (err) {
+          typingEl.textContent = 'Could not reach chat right now. Call or text us directly at (707) 888-4635 for a free estimate.';
+        } finally {
+          sendBtn.disabled = false;
+          messagesEl.scrollTop = messagesEl.scrollHeight;
+        }
+      }
+
+      window.sendQuickChat = function (text) {
+        sendToN8n(text);
+      };
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var text = input.value.trim();
+        if (text) sendToN8n(text);
+      });
+    })();
+  </script>
+</body>
+</html>
